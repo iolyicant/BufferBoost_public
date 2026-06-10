@@ -1,0 +1,80 @@
+# BufferBoost Privacy Policy
+
+Last updated: June 2026
+
+BufferBoost is a Chrome extension that helps improve the HTML5 video watching experience by providing buffering-related controls and optional Pro features such as Universal Resume, Watch History, resume prompts, Freeze Watchdog, and automatic freeze recovery.
+
+This Privacy Policy explains what data BufferBoost stores, what data it sends, and how that data is used.
+
+## Single purpose
+
+BufferBoost’s single purpose is to improve the HTML5 video watching experience on websites the user chooses to visit.
+
+BufferBoost uses content scripts to detect supported HTML5 video elements, apply user-selected buffering and resume behavior, and provide optional watch-continuity features.
+
+## Data stored locally
+
+BufferBoost may store the following data locally in the user’s browser using Chrome storage:
+
+* Extension settings
+* User preferences
+* Watch history
+* Resume positions
+* Pro license state
+* License instance information
+
+This data is stored locally on the user’s device/browser. BufferBoost does not upload watch history, resume positions, video URLs, video titles, or browsing history to the developer.
+
+Users can clear watch history and remove/deactivate their license from inside the extension.
+
+## License validation
+
+BufferBoost Pro is an optional paid upgrade.
+
+When a user activates, validates, or deactivates a Pro license, BufferBoost contacts the Lemon Squeezy License API.
+
+For license validation, BufferBoost may send license-related information to Lemon Squeezy, such as:
+
+* License key
+* License instance identifier
+* License activation, validation, or deactivation request data
+
+BufferBoost does not send watch history, resume positions, video URLs, video titles, browsing history, or video content to Lemon Squeezy.
+
+Payments are handled by Lemon Squeezy. BufferBoost does not process or store credit card numbers or payment details.
+
+## Data not collected by BufferBoost
+
+BufferBoost does not collect analytics.
+
+BufferBoost does not sell user data.
+
+BufferBoost does not transfer user data to third parties except as needed for the user-requested license validation through Lemon Squeezy.
+
+BufferBoost does not collect personal communications, health information, location data, financial account information, or payment card information.
+
+BufferBoost does not read passwords, form inputs, private messages, emails, or chat messages.
+
+## Website access
+
+BufferBoost may run content scripts on websites visited by the user because supported HTML5 video players can appear on many different websites and may be embedded inside third-party iframes.
+
+This access is used only to detect supported HTML5 video elements and apply BufferBoost’s video-related features locally.
+
+BufferBoost does not use this access to collect, sell, or transmit browsing history or page content to the developer.
+
+## Remote code
+
+BufferBoost does not use remote executable code.
+
+All executable extension code is included in the extension package submitted to the Chrome Web Store. Network responses from Lemon Squeezy are used only as license validation data and are not executed as code.
+
+## Data retention
+
+Local watch history, resume positions, settings, and license state remain stored in the user’s browser until the user clears them, removes the license, resets the extension data, or uninstalls the extension.
+
+## Contact
+
+For privacy questions or support, contact:
+
+[d.b.e@dr.com](mailto:d.b.e@dr.com)
